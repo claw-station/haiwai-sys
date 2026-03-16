@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>Marketing Mode 投放策划演示台</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div>
+        <h1>Marketing Mode · 智能投放策划系统</h1>
+        <p class="subtitle">基于完整营销知识库的全球媒介与整合营销工作台</p>
+      </div>
+      <div class="header-right">
+        <span class="badge">内部版本 · 示例数据</span>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <aside class="sidebar">
+        <section class="card">
+          <h2>任务</h2>
+          <p class="hint" style="margin-top:-6px;">选择一个真实投放场景，系统将加载目标、预算、市场与约束条件。</p>
+          <div class="options-group" id="case-options"></div>
+        </section>
+
+        <section class="card">
+          <h2>智能决策分析链</h2>
+          <p id="step-hint" class="step-hint"></p>
+          <div id="workflow-steps" class="workflow"></div>
+          <div class="divider"></div>
+          <div id="step-controls"></div>
+        </section>
+
+        <section class="card fixed-actions">
+          <button id="btn-run-step" class="btn primary">运行当前步骤（AI）</button>
+          <div class="pill-row" style="margin:0;">
+            <span class="pill">无需联网</span>
+            <span class="pill">示例案例</span>
+            <span class="pill">可交互操作</span>
+          </div>
+          <p class="hint">提示：每一步会更新右侧输出，并记录“AI 决策日志”。</p>
+        </section>
+      </aside>
+
+      <section class="content">
+        <section class="card report-header">
+          <div class="report-title-row">
+            <div>
+              <h2 class="report-title">投放工作台 · 输出预览（实时刷新）</h2>
+              <p class="report-subtitle">以“案例 → 工作流步骤 → 输出与追踪”的方式，模拟真实投放团队的使用路径。</p>
+            </div>
+            <div class="report-actions">
+              <button id="btn-copy" class="btn secondary small">复制报告摘要</button>
+            </div>
+          </div>
+          <div id="summary-strip" class="summary-strip"></div>
+        </section>
+        <section class="card report-section">
+          <div class="tabs" id="result-tabs">
+            <button class="tab active" data-tab="overview">方案总览</button>
+            <button class="tab" data-tab="media">媒介计划</button>
+            <button class="tab" data-tab="creative">创意与内容</button>
+            <button class="tab" data-tab="timeline">时间轴</button>
+            <button class="tab" data-tab="metrics">指标与实验</button>
+            <button class="tab" data-tab="data">数据 &amp; 追踪</button>
+            <button class="tab" data-tab="console">AI 决策日志</button>
+          </div>
+          <div class="tab-panels">
+            <div class="tab-panel active" id="panel-overview"></div>
+            <div class="tab-panel" id="panel-media"></div>
+            <div class="tab-panel" id="panel-creative"></div>
+            <div class="tab-panel" id="panel-timeline"></div>
+            <div class="tab-panel" id="panel-metrics"></div>
+            <div class="tab-panel" id="panel-data"></div>
+            <div class="tab-panel" id="panel-console"></div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
+
